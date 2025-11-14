@@ -29,6 +29,14 @@ export function setMemoryCache(data: Pokemon[]): void {
 }
 
 /**
+ * Clears memory cache (for testing purposes)
+ */
+export function clearMemoryCache(): void {
+  memoryCache = null;
+  logger.debug('Memory cache cleared');
+}
+
+/**
  * Gets data from filesystem cache
  */
 export async function getFileCache(): Promise<Pokemon[] | null> {
