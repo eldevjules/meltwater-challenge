@@ -35,7 +35,7 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts",
-    "src/types/jest-dom.d.ts"
+    "src/jest-setup.d.ts"
   ],
   "exclude": [
     "node_modules"

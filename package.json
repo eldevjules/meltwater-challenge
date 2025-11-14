@@ -13,7 +13,8 @@
     "lint:fix": "eslint src/ --fix",
     "typecheck": "tsc --noEmit",
     "fetch-pokemon": "ts-node --project tsconfig.node.json scripts/fetch-pokemon.ts",
-    "prebuild": "npm run fetch-pokemon"
+    "prebuild": "npm run fetch-pokemon",
+    "check:all": "npm run typecheck && npm run lint && npm test"
   },
   "dependencies": {
     "@emotion/react": "^11.11.4",
