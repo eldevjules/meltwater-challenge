@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-pokemon": "ts-node --project tsconfig.node.json scripts/fetch-pokemon.ts",
+    "prebuild": "npm run fetch-pokemon"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
